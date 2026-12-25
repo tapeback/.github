@@ -12,6 +12,6 @@
 2. [Connect your AI](https://tapeback.in/developers/docs/connect)
 3. Ask: "Build what they showed on yesterday's call"
 
-Using Claude Code or Codex? Install from [tapeback-plugin](https://github.com/nithish932/tapeback-plugin).
+Using Claude Code or Codex? Install from [tapeback/plugins](https://github.com/tapeback/plugins).
 
 [Website](https://tapeback.in) · [Developers](https://tapeback.in/developers) · [Help](https://tapeback.in/help) · [Security](https://tapeback.in/security) · support@tapeback.in
